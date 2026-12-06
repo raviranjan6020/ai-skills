@@ -25,4 +25,6 @@ Write like a careful engineer explaining to a colleague. Short. Precise. Nothing
 
 ## Before finishing
 
+Apply `human-writing` (patterns from Wikipedia's Signs of AI writing) and run its `scripts/check.sh`.
+
 Read the text once as the reader. Delete every word that can go without losing meaning. Then delete one more.

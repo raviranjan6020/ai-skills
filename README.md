@@ -7,8 +7,8 @@ Rules, skills, hooks, and permissions for coding agents. One source, installed i
 | Path | What |
 |---|---|
 | `AGENTS.md` | Core rules, tool agnostic. Sections 1 to 4 adapted from [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) (MIT). Sections 5 and 6 are mine. |
-| `rules/` | Topic rules: verification, security, go, oss-contrib, k8s-sigs |
-| `skills/` | Agent Skills: `oss-pr`, `go-review`, `docs-writing` |
+| `rules/` | Topic rules: verification, security, go, oss-contrib, k8s-sigs, writing |
+| `skills/` | Agent Skills: `oss-pr`, `go-review`, `docs-writing`, `human-writing` |
 | `agents/` | Claude Code subagents: `security-reviewer` (read only) |
 | `hooks/go-fmt.sh` | Runs gofmt after every Edit or Write of a `.go` file |
 | `claude/` | Claude Code only: `CLAUDE.md` (imports `AGENTS.md`), `settings.json` (permissions, hook, no AI attribution) |
@@ -73,7 +73,7 @@ Inside a Claude Code session:
 
 ```
 /context        CLAUDE.md, rules, skills, agents loaded
-/skills         oss-pr, go-review, docs-writing listed
+/skills         oss-pr, go-review, docs-writing, human-writing listed
 /hooks          PostToolUse Edit|Write shows go-fmt.sh
 /permissions    deny list shows git push to main and secret paths
 /status         settings sources in effect
