@@ -6,5 +6,5 @@
   "license": "MIT",
   "keywords": ["guidelines", "go", "kubernetes", "security", "oss"],
   "skills": ["./skills/master", "./skills/go-review", "./skills/docs-writing", "./skills/human-writing"],
-  "agents": ["./agents/security-reviewer.md", "./agents/worker.md", "./agents/verifier.md"]
+  "agents": ["./agents/security-reviewer.md", "./agents/worker.md", "./agents/verifier.md", "./agents/reviewer.md"]
 }
