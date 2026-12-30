@@ -9,7 +9,7 @@ Rules, skills, hooks, and permissions for coding agents. One source, installed i
 | `AGENTS.md` | Core rules, tool agnostic. Sections 1 to 4 adapted from [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) (MIT). Sections 5 and 6 are mine. |
 | `rules/` | Topic rules: verification, security, go, writing |
 | `skills/` | Agent Skills: `master`, `go-review`, `docs-writing`, `human-writing` |
-| `agents/` | Claude Code subagents: `security-reviewer` (read only), `worker` and `verifier` (used by `/master`) |
+| `agents/` | Claude Code subagents: `security-reviewer` (read only), `worker`, `verifier` and `reviewer` (used by `/master`) |
 | `hooks/go-fmt.sh` | Runs gofmt after every Edit or Write of a `.go` file |
 | `claude/` | Claude Code only: `CLAUDE.md` (imports `AGENTS.md`), `settings.json` (permissions, hook, no AI attribution) |
 | `install.sh` | Links or generates config for each tool |
